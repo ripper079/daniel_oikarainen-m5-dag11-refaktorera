@@ -23,9 +23,11 @@ MASSIV refaktorisering måste till här! De får ett urval här
 
 Vilka moduler vill jag ha, och vad ansvarar varje för? (Plan FÖRE du kodar.)
 
-| Modul | Ansvar |
-| ----- | ------ |
-|       |        |
+| Modul      | Ansvar                                                     |
+| ---------- | ---------------------------------------------------------- |
+| konstanter | Samlingsplats för alla konstanter. Gäller för alla moduler |
+
+Kommer Lägga till innan jag implementerar koden i separat modul.
 
 ## 3. Det jag valde bort
 
